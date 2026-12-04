@@ -4,237 +4,269 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#16301F">
 <title>Souper de Noël des Gélinas</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Jost:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap">
 <style>
   :root {
-    --paper: #FBF8F1;
-    --ink: #1C2620;
-    --muted: #5A6A60;
-    --line: #D9CFBE;
-    --line-strong: #C9BCA6;
-    --accent: #1F4D3A;
+    --night: #16301F;
+    --paper: #FBF7EE;
+    --ink: #1E2A22;
+    --muted: #5C6B61;
+    --green: #1F4D3A;
     --berry: #8A2432;
+    --gold: #A8844B;
+    --line: #E2D7C3;
   }
   * { box-sizing: border-box; }
-  html, body { margin: 0; background: var(--paper); color: var(--ink); }
+  html { background: var(--night); }
   body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--night);
+    color: var(--ink);
     font-family: "Jost", system-ui, -apple-system, sans-serif;
-    font-size: 16px;
-    line-height: 1.4;
+    font-size: 17px;
+    line-height: 1.45;
     -webkit-font-smoothing: antialiased;
   }
-  .page {
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 24px 16px 40px;
-  }
+  .page { padding: 28px 16px 48px; }
   .card {
-    position: relative;
-    border: 1px solid var(--accent);
-    outline: 1px solid var(--line);
-    outline-offset: -7px;
-    padding: 40px 24px 32px;
+    max-width: 680px;
+    margin: 0 auto;
+    background: var(--paper);
+    border-radius: 4px;
+    padding: 12px;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.35);
   }
-  header { text-align: center; }
+  .frame {
+    border: 1px solid var(--gold);
+    outline: 1px solid var(--line);
+    outline-offset: -6px;
+    padding: 44px 22px 36px;
+    text-align: center;
+  }
+  @media (min-width: 640px) {
+    .page { padding: 56px 24px 72px; }
+    .card { padding: 16px; }
+    .frame { padding: 60px 56px 48px; }
+  }
+
   .when {
     margin: 0;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 500;
-    letter-spacing: 3px;
+    letter-spacing: 3.5px;
     text-transform: uppercase;
     color: var(--muted);
   }
   h1 {
-    margin: 10px 0 0;
+    margin: 14px 0 0;
     font-family: "Cormorant Garamond", Georgia, serif;
     font-weight: 700;
-    font-size: clamp(42px, 9vw, 64px);
-    line-height: 1;
-    color: var(--accent);
+    font-size: clamp(46px, 11vw, 72px);
+    line-height: 0.95;
+    color: var(--green);
     text-wrap: balance;
   }
   .family {
-    margin: 2px 0 0;
+    margin: 4px 0 0;
     font-family: "Cormorant Garamond", Georgia, serif;
     font-style: italic;
     font-weight: 600;
-    font-size: clamp(22px, 5vw, 28px);
+    font-size: clamp(24px, 6vw, 32px);
     color: var(--berry);
   }
-  .ornament {
+
+  .divider {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 14px;
-    margin: 14px 0 6px;
+    gap: 12px;
+    margin: 30px auto;
   }
-  .ornament span { width: min(120px, 25vw); height: 1px; background: var(--line-strong); }
-  .columns {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 28px;
-    margin-top: 24px;
-  }
-  @media (min-width: 720px) {
-    .card { padding: 48px 56px 36px; }
-    .columns { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 52px; }
-  }
-  .col { display: flex; flex-direction: column; gap: 28px; }
+  .divider span { width: 72px; height: 1px; background: var(--gold); opacity: 0.6; }
+  .divider.big { margin: 22px auto 34px; }
+  .divider.big span { width: min(130px, 26vw); }
+
   section h2 {
     margin: 0;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 4px 10px;
     font-family: "Cormorant Garamond", Georgia, serif;
     font-weight: 700;
-    font-size: 28px;
-    line-height: 1.1;
-    color: var(--accent);
+    font-size: 34px;
+    line-height: 1.05;
+    color: var(--green);
   }
-  section h2 small {
-    font-family: "Jost", sans-serif;
-    font-weight: 500;
+  .tag {
+    margin: 6px 0 16px;
     font-size: 11px;
-    letter-spacing: 2px;
+    font-weight: 600;
+    letter-spacing: 3px;
     text-transform: uppercase;
     color: var(--berry);
   }
-  .rule { height: 1px; background: var(--line); margin: 8px 0 10px; }
-  .group {
-    margin: 12px 0 6px;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    color: var(--muted);
-  }
-  .group:first-of-type { margin-top: 0; }
-  ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
-  li { font-weight: 500; }
+  ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; }
+  li { font-weight: 500; text-wrap: balance; }
   li em {
     display: block;
-    font-weight: 400;
-    font-size: 14px;
+    margin-top: 1px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 18px;
     color: var(--muted);
   }
-  footer { text-align: center; margin-top: 32px; }
-  footer span { display: block; width: 64px; height: 1px; background: var(--line-strong); margin: 0 auto 10px; }
+
+  .duo {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+  @media (min-width: 560px) {
+    .duo { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+    .duo > div + div { border-left: 1px solid var(--line); padding-left: 32px; }
+  }
+  .sub {
+    margin: 0 0 10px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-style: italic;
+    font-weight: 600;
+    font-size: 22px;
+    color: var(--gold);
+  }
+
+  .served {
+    margin: 18px auto 0;
+    max-width: 30ch;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-style: italic;
+    font-size: 19px;
+    color: var(--muted);
+    text-wrap: balance;
+  }
+
+  .kids {
+    margin-top: 34px;
+    padding: 18px 16px;
+    border: 1px dashed var(--line);
+    border-radius: 3px;
+  }
+  .kids h3 {
+    margin: 0 0 8px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 700;
+    font-size: 24px;
+    color: var(--berry);
+  }
+  .kids p { margin: 0; font-weight: 500; }
+
   footer p {
     margin: 0;
     font-family: "Cormorant Garamond", Georgia, serif;
     font-style: italic;
-    font-size: 18px;
+    font-size: 19px;
     color: #3E4C43;
     text-wrap: balance;
-  }
-  @media print {
-    .page { padding: 0; }
   }
 </style>
 </head>
 <body>
 <main class="page">
   <article class="card">
-    <header>
-      <p class="when">25 décembre 2026 · Trois-Rivières · chez Sylvie</p>
-      <h1>Souper de Noël</h1>
-      <p class="family">des Gélinas</p>
-      <div class="ornament" aria-hidden="true">
-        <span></span>
-        <svg width="44" height="22" viewBox="0 0 44 22" fill="none" stroke="#1F4D3A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 20V4"/><path d="M22 8c-3-3-7-3-9-2 2 3 6 4 9 2z"/><path d="M22 8c3-3 7-3 9-2-2 3-6 4-9 2z"/><path d="M22 14c-4-3-9-3-12-1 3 3 8 4 12 1z"/><path d="M22 14c4-3 9-3 12-1-3 3-8 4-12 1z"/><circle cx="22" cy="3" r="1.6" fill="#8A2432" stroke="none"/></svg>
-        <span></span>
-      </div>
-    </header>
+    <div class="frame">
 
-    <div class="columns">
-      <div class="col">
-        <section>
-          <h2>L'apéro <small>bouchées passées</small></h2>
-          <div class="rule"></div>
-          <ul>
-            <li>Foie gras sur brioche <em>gelée de pommes</em></li>
-            <li>Craquelins de riz au homard façon Tri Express</li>
-            <li>Bouchées chaudes aux olives</li>
-            <li>Croûtons de poireaux et bacon</li>
-            <li>Saucisses cocktail</li>
-          </ul>
-        </section>
+      <header>
+        <p class="when">25 décembre 2026 · Trois-Rivières · chez Sylvie</p>
+        <h1>Souper de Noël</h1>
+        <p class="family">des Gélinas</p>
+        <div class="divider big" aria-hidden="true">
+          <span></span>
+          <svg width="46" height="24" viewBox="0 0 44 22" fill="none" stroke="#1F4D3A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 20V4"/><path d="M22 8c-3-3-7-3-9-2 2 3 6 4 9 2z"/><path d="M22 8c3-3 7-3 9-2-2 3-6 4-9 2z"/><path d="M22 14c-4-3-9-3-12-1 3 3 8 4 12 1z"/><path d="M22 14c4-3 9-3 12-1-3 3-8 4-12 1z"/><circle cx="22" cy="3" r="1.6" fill="#8A2432" stroke="none"/></svg>
+          <span></span>
+        </div>
+      </header>
 
-        <section>
-          <h2>Le buffet froid <small>terre et mer</small></h2>
-          <div class="rule"></div>
-          <p class="group">La mer</p>
-          <ul>
-            <li>Gravlax maison, sauce aigrelette</li>
-            <li>Terrine de saumon et pétoncles</li>
-            <li>Truite fumée en coquille croustillante</li>
-            <li>Montagne de grosses crevettes</li>
-            <li>Rémoulade de céleri-rave et pomme verte au crabe des neiges</li>
-          </ul>
-          <p class="group">Le terroir</p>
-          <ul>
-            <li>Pâté croûte Richelieu</li>
-            <li>Magret de canard séché</li>
-            <li>Saucisson au gin et à l'épinette</li>
-            <li>Fromages d'ici et d'ailleurs</li>
-          </ul>
-        </section>
-      </div>
+      <section>
+        <h2>L'apéro</h2>
+        <p class="tag">Bouchées passées</p>
+        <ul>
+          <li>Foie gras sur brioche <em>gelée de pommes</em></li>
+          <li>Craquelins de riz au homard façon Tri Express</li>
+          <li>Bouchées chaudes aux olives</li>
+          <li>Croûtons de poireaux et bacon</li>
+          <li>Saucisses cocktail</li>
+        </ul>
+      </section>
 
-      <div class="col">
-        <section>
-          <h2>Le buffet chaud <small>traditionnel</small></h2>
-          <div class="rule"></div>
-          <ul>
-            <li>Rôti de dinde farci <em>porc, champignons et noisettes, sauce au fond de canard</em></li>
-            <li>Filet de bœuf <em>saisi au beurre et aux aromates, sauce au vin rouge</em></li>
-            <li>Tourtière <em>ketchup maison</em></li>
-            <li>Ragoût de pattes de porc et boulettes</li>
-          </ul>
-        </section>
+      <div class="divider" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div>
 
-        <section>
-          <h2>Les accompagnements</h2>
-          <div class="rule"></div>
-          <ul>
-            <li>Purée de pommes de terre</li>
-            <li>Carottes glacées</li>
-            <li>Haricots verts</li>
-          </ul>
-        </section>
+      <section>
+        <h2>Le buffet froid</h2>
+        <p class="tag">Terre et mer</p>
+        <div class="duo">
+          <div>
+            <p class="sub">La mer</p>
+            <ul>
+              <li>Gravlax maison, sauce aigrelette</li>
+              <li>Terrine de saumon et pétoncles</li>
+              <li>Truite fumée en coquille croustillante</li>
+              <li>Montagne de grosses crevettes</li>
+              <li>Rémoulade de céleri-rave et pomme verte au crabe des neiges</li>
+            </ul>
+          </div>
+          <div>
+            <p class="sub">La terre</p>
+            <ul>
+              <li>Pâté croûte Richelieu</li>
+              <li>Magret de canard séché</li>
+              <li>Saucisson au gin et à l'épinette</li>
+              <li>Fromages d'ici et d'ailleurs</li>
+            </ul>
+          </div>
+        </div>
+      </section>
 
-        <section>
-          <h2>Pour les enfants</h2>
-          <div class="rule"></div>
-          <ul>
-            <li>Doigts de poulet</li>
-            <li>Macaroni au fromage</li>
-            <li>Brochettes fromage et cerise</li>
-          </ul>
-        </section>
+      <div class="divider" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div>
 
-        <section>
-          <h2>Les desserts</h2>
-          <div class="rule"></div>
-          <ul>
-            <li>Bûches de Noël <em>Dubaï framboise · roulée pralinée</em></li>
-            <li>Tarte à l'érable</li>
-            <li>Tarte aux pommes et crème glacée à la vanille</li>
-            <li>Une douceur pour les enfants</li>
-            <li>Fudge à l'érable</li>
-          </ul>
-        </section>
-      </div>
+      <section>
+        <h2>Le buffet chaud</h2>
+        <p class="tag">Traditionnel</p>
+        <ul>
+          <li>Rôti de dinde farci <em>porc, champignons et noisettes, sauce au fond de canard</em></li>
+          <li>Filet de bœuf <em>saisi au beurre et aux aromates, sauce au vin rouge</em></li>
+          <li>Tourtière <em>ketchup maison</em></li>
+          <li>Ragoût de pattes de porc et boulettes</li>
+        </ul>
+        <p class="served">Purée de pommes de terre, carottes glacées et haricots verts</p>
+      </section>
+
+      <div class="divider" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div>
+
+      <section>
+        <h2>Les desserts</h2>
+        <p class="tag">Pour finir en douceur</p>
+        <ul>
+          <li>Bûches de Noël <em>Dubaï framboise et roulée pralinée</em></li>
+          <li>Tarte à l'érable</li>
+          <li>Tarte aux pommes et crème glacée à la vanille</li>
+          <li>Fudge à l'érable</li>
+        </ul>
+
+        <div class="kids">
+          <h3>Pour les enfants</h3>
+          <p>Doigts de poulet · Macaroni au fromage · Brochettes fromage et cerise · Une douceur juste pour eux</p>
+        </div>
+      </section>
+
+      <div class="divider" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div>
+
+      <footer>
+        <p>Avec la complicité de Valérie, tante Dadou, Loulou, Alexandre et Sylvie, et de toute la famille</p>
+      </footer>
+
     </div>
-
-    <footer>
-      <span aria-hidden="true"></span>
-      <p>Avec la complicité de Valérie, tante Dadou, Loulou, Alexandre et Sylvie, et de toute la famille</p>
-    </footer>
   </article>
 </main>
 </body>
