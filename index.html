@@ -48,11 +48,6 @@
     padding: 44px 22px 36px;
     text-align: center;
   }
-  @media (min-width: 640px) {
-    .page { padding: 56px 24px 72px; }
-    .card { padding: 16px; }
-    .frame { padding: 60px 56px 48px; }
-  }
 
   .when {
     margin: 0;
@@ -170,6 +165,68 @@
     color: #3E4C43;
     text-wrap: balance;
   }
+
+  /* Feuille format lettre (8,5 × 11 po) : grand écran et impression */
+  @media (min-width: 880px), print {
+    body { font-size: 15px; line-height: 1.38; }
+    .page { padding: 48px 24px 64px; }
+    .card {
+      width: 816px;
+      max-width: none;
+      height: 1056px;
+      padding: 14px;
+      border-radius: 2px;
+    }
+    .frame {
+      height: 100%;
+      padding: 38px 44px 28px;
+      display: flex;
+      flex-direction: column;
+    }
+    h1 { font-size: 58px; margin-top: 10px; }
+    .family { font-size: 27px; margin-top: 2px; }
+    .divider { margin: 16px auto; }
+    .divider.big { margin: 14px auto 22px; }
+    .divider.big span { width: 120px; }
+    .cols {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-items: start;
+    }
+    .cols > .col ~ .col { border-left: 1px solid var(--line); padding-left: 32px; }
+    .cols > .col:first-child { padding-right: 32px; }
+    .divider.mid { display: none; }
+    section h2 { font-size: 30px; }
+    .tag { margin: 4px 0 12px; font-size: 10px; }
+    ul { gap: 7px; }
+    li em { font-size: 15.5px; margin-top: 0; }
+    .duo { grid-template-columns: 1fr; gap: 12px; }
+    .duo > div + div { border-left: 0; padding-left: 0; }
+    .sub { font-size: 19px; margin-bottom: 6px; }
+    .served { font-size: 16.5px; margin-top: 12px; }
+    .kids { margin-top: 20px; padding: 12px 12px; }
+    .kids h3 { font-size: 20px; margin-bottom: 4px; }
+    .kids p { font-size: 13.5px; }
+    footer .divider { margin-top: 18px; }
+    footer p { font-size: 16.5px; }
+  }
+
+  @page { size: letter; margin: 0; }
+  @media print {
+    html, body { background: #fff; min-height: 0; }
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .page { padding: 0; }
+    .card {
+      width: 8.5in;
+      height: 11in;
+      margin: 0;
+      border-radius: 0;
+      box-shadow: none;
+      padding: 0.25in;
+      overflow: hidden;
+    }
+  }
 </style>
 </head>
 <body>
@@ -188,81 +245,86 @@
         </div>
       </header>
 
-      <section>
-        <h2>L'apéro</h2>
-        <p class="tag">Bouchées passées</p>
-        <ul>
-          <li>Foie gras sur brioche <em>gelée de pommes</em></li>
-          <li>Craquelins de riz au homard façon Tri Express</li>
-          <li>Bouchées chaudes aux olives</li>
-          <li>Croûtons de poireaux et bacon</li>
-          <li>Saucisses cocktail</li>
-        </ul>
-      </section>
-
-      <div class="divider" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div>
-
-      <section>
-        <h2>Le buffet froid</h2>
-        <p class="tag">Terre et mer</p>
-        <div class="duo">
-          <div>
-            <p class="sub">La mer</p>
+      <div class="cols">
+        <div class="col">
+          <section>
+            <h2>L'apéro</h2>
+            <p class="tag">Bouchées passées</p>
             <ul>
-              <li>Gravlax maison, sauce aigrelette</li>
-              <li>Terrine de saumon et pétoncles</li>
-              <li>Truite fumée en coquille croustillante</li>
-              <li>Montagne de grosses crevettes</li>
-              <li>Rémoulade de céleri-rave et pomme verte au crabe des neiges</li>
+              <li>Foie gras sur brioche <em>gelée de pommes</em></li>
+              <li>Craquelins de riz au homard façon Tri Express</li>
+              <li>Bouchées chaudes aux olives</li>
+              <li>Croûtons de poireaux et bacon</li>
+              <li>Saucisses cocktail</li>
             </ul>
-          </div>
-          <div>
-            <p class="sub">La terre</p>
+          </section>
+
+          <div class="divider" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div>
+
+          <section>
+            <h2>Le buffet froid</h2>
+            <p class="tag">Terre et mer</p>
+            <div class="duo">
+              <div>
+                <p class="sub">La mer</p>
+                <ul>
+                  <li>Gravlax maison, sauce aigrelette</li>
+                  <li>Terrine de saumon et pétoncles</li>
+                  <li>Truite fumée en coquille croustillante</li>
+                  <li>Montagne de grosses crevettes</li>
+                  <li>Rémoulade de céleri-rave et pomme verte au crabe des neiges</li>
+                </ul>
+              </div>
+              <div>
+                <p class="sub">La terre</p>
+                <ul>
+                  <li>Pâté croûte Richelieu</li>
+                  <li>Magret de canard séché</li>
+                  <li>Saucisson au gin et à l'épinette</li>
+                  <li>Fromages d'ici et d'ailleurs</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="divider mid" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div>
+
+        <div class="col">
+          <section>
+            <h2>Le buffet chaud</h2>
+            <p class="tag">Traditionnel</p>
             <ul>
-              <li>Pâté croûte Richelieu</li>
-              <li>Magret de canard séché</li>
-              <li>Saucisson au gin et à l'épinette</li>
-              <li>Fromages d'ici et d'ailleurs</li>
+              <li>Rôti de dinde farci <em>porc, champignons et noisettes, sauce au fond de canard</em></li>
+              <li>Filet de bœuf <em>saisi au beurre et aux aromates, sauce au vin rouge</em></li>
+              <li>Tourtière <em>ketchup maison</em></li>
+              <li>Ragoût de pattes de porc et boulettes</li>
             </ul>
-          </div>
+            <p class="served">Purée de pommes de terre, carottes glacées et haricots verts</p>
+          </section>
+
+          <div class="divider" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div>
+
+          <section>
+            <h2>Les desserts</h2>
+            <p class="tag">Pour finir en douceur</p>
+            <ul>
+              <li>Bûches de Noël <em>Dubaï framboise et roulée pralinée</em></li>
+              <li>Tarte à l'érable</li>
+              <li>Tarte aux pommes et crème glacée à la vanille</li>
+              <li>Fudge à l'érable</li>
+            </ul>
+
+            <div class="kids">
+              <h3>Pour les enfants</h3>
+              <p>Doigts de poulet · Macaroni au fromage · Brochettes fromage et cerise · Une douceur juste pour eux</p>
+            </div>
+          </section>
         </div>
-      </section>
-
-      <div class="divider" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div>
-
-      <section>
-        <h2>Le buffet chaud</h2>
-        <p class="tag">Traditionnel</p>
-        <ul>
-          <li>Rôti de dinde farci <em>porc, champignons et noisettes, sauce au fond de canard</em></li>
-          <li>Filet de bœuf <em>saisi au beurre et aux aromates, sauce au vin rouge</em></li>
-          <li>Tourtière <em>ketchup maison</em></li>
-          <li>Ragoût de pattes de porc et boulettes</li>
-        </ul>
-        <p class="served">Purée de pommes de terre, carottes glacées et haricots verts</p>
-      </section>
-
-      <div class="divider" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div>
-
-      <section>
-        <h2>Les desserts</h2>
-        <p class="tag">Pour finir en douceur</p>
-        <ul>
-          <li>Bûches de Noël <em>Dubaï framboise et roulée pralinée</em></li>
-          <li>Tarte à l'érable</li>
-          <li>Tarte aux pommes et crème glacée à la vanille</li>
-          <li>Fudge à l'érable</li>
-        </ul>
-
-        <div class="kids">
-          <h3>Pour les enfants</h3>
-          <p>Doigts de poulet · Macaroni au fromage · Brochettes fromage et cerise · Une douceur juste pour eux</p>
-        </div>
-      </section>
-
-      <div class="divider" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div>
+      </div>
 
       <footer>
+        <div class="divider" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div>
         <p>Avec la complicité de Valérie, tante Dadou, Loulou, Alexandre et Sylvie, et de toute la famille</p>
       </footer>
 
