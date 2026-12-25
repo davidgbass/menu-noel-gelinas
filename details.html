@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#16301F">
-<title>D'où vient chaque plat · Noël des Gélinas 2026</title>
-<meta name="description" content="Ce qu'il y a dans chaque plat du souper du 25 décembre 2026, qui l'a préparé et d'où il vient.">
+<title>Les ingrédients · Noël des Gélinas 2026</title>
+<meta name="description" content="Les ingrédients de chaque plat du souper du 25 décembre 2026, et d'où ils viennent.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_CA">
-<meta property="og:title" content="D'où vient chaque plat · Noël des Gélinas 2026">
-<meta property="og:description" content="Ce qu'il y a dans chaque plat du souper du 25 décembre 2026, qui l'a préparé et d'où il vient.">
+<meta property="og:title" content="Les ingrédients · Noël des Gélinas 2026">
+<meta property="og:description" content="Les ingrédients de chaque plat du souper du 25 décembre 2026, et d'où ils viennent.">
 <meta property="og:url" content="https://davidgbass.github.io/menu-noel-gelinas/details.html">
 <meta property="og:image" content="https://davidgbass.github.io/menu-noel-gelinas/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -25,263 +25,41 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap">
 <style>
-  :root {
-    --night: #16301F;
-    --paper: #FBF7EE;
-    --ink: #1E2A22;
-    --muted: #5C6B61;
-    --green: #1F4D3A;
-    --berry: #8A2432;
-    --gold: #A8844B;
-    --line: #E2D7C3;
-  }
-  * { box-sizing: border-box; }
-  html { background: var(--night); }
-  body {
-    margin: 0;
-    min-height: 100vh;
-    background: var(--night);
-    color: var(--ink);
-    font-family: "Jost", system-ui, -apple-system, sans-serif;
-    font-size: 17px;
-    line-height: 1.45;
-    -webkit-font-smoothing: antialiased;
-  }
-  .page { padding: 28px 16px 48px; }
-  .card {
-    max-width: 680px;
-    margin: 0 auto;
-    background: var(--paper);
-    border-radius: 4px;
-    padding: 12px;
-    box-shadow: 0 24px 60px rgba(0,0,0,0.35);
-  }
-  .frame {
-    border: 1px solid var(--gold);
-    outline: 1px solid var(--line);
-    outline-offset: -6px;
-    padding: 44px 22px 36px;
-    text-align: center;
-  }
-
-  .when {
-    margin: 0;
-    font-size: 11px;
-    font-weight: 500;
-    letter-spacing: 3.5px;
-    text-transform: uppercase;
-    color: var(--muted);
-  }
-  h1 {
-    margin: 14px 0 0;
-    font-family: "Cormorant Garamond", Georgia, serif;
-    font-weight: 700;
-    font-size: clamp(46px, 11vw, 72px);
-    line-height: 0.95;
-    color: var(--green);
-    text-wrap: balance;
-  }
-  .family {
-    margin: 4px 0 0;
-    font-family: "Cormorant Garamond", Georgia, serif;
-    font-style: italic;
-    font-weight: 600;
-    font-size: clamp(24px, 6vw, 32px);
-    color: var(--berry);
-  }
-
-  .divider {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    margin: 30px auto;
-  }
-  .divider span { width: 72px; height: 1px; background: var(--gold); opacity: 0.6; }
-  .divider.big { margin: 22px auto 34px; }
-  .divider.big span { width: min(130px, 26vw); }
-
-  section h2 {
-    margin: 0;
-    font-family: "Cormorant Garamond", Georgia, serif;
-    font-weight: 700;
-    font-size: 34px;
-    line-height: 1.05;
-    color: var(--green);
-  }
-  .tag {
-    margin: 6px 0 16px;
-    font-size: 11px;
-    font-weight: 600;
-    letter-spacing: 3px;
-    text-transform: uppercase;
-    color: var(--berry);
-  }
-  ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; }
-  li { font-weight: 500; text-wrap: balance; }
-  li em {
-    display: block;
-    margin-top: 1px;
-    font-family: "Cormorant Garamond", Georgia, serif;
-    font-style: italic;
-    font-weight: 500;
-    font-size: 18px;
-    color: var(--muted);
-  }
-
-  .duo {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 22px;
-  }
-  @media (min-width: 560px) {
-    .duo { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
-    .duo > div + div { border-left: 1px solid var(--line); padding-left: 32px; }
-  }
-  .sub {
-    margin: 0 0 10px;
-    font-family: "Cormorant Garamond", Georgia, serif;
-    font-style: italic;
-    font-weight: 600;
-    font-size: 22px;
-    color: var(--gold);
-  }
-
-  .served {
-    margin: 18px auto 0;
-    max-width: 30ch;
-    font-family: "Cormorant Garamond", Georgia, serif;
-    font-style: italic;
-    font-size: 19px;
-    color: var(--muted);
-    text-wrap: balance;
-  }
-
-  .kids {
-    margin-top: 34px;
-    padding: 18px 16px;
-    border: 1px dashed var(--line);
-    border-radius: 3px;
-  }
-  .kids h3 {
-    margin: 0 0 8px;
-    font-family: "Cormorant Garamond", Georgia, serif;
-    font-weight: 700;
-    font-size: 24px;
-    color: var(--berry);
-  }
-  .kids p { margin: 0; font-weight: 500; }
-
-  footer p {
-    margin: 0;
-    font-family: "Cormorant Garamond", Georgia, serif;
-    font-style: italic;
-    font-size: 19px;
-    color: #3E4C43;
-    text-wrap: balance;
-  }
-
-  /* Feuille format lettre (8,5 × 11 po) : grand écran et impression */
-  @media (min-width: 880px), print {
-    body { font-size: 15px; line-height: 1.38; }
-    .page { padding: 48px 24px 64px; }
-    .card {
-      width: 816px;
-      max-width: none;
-      height: 1056px;
-      padding: 14px;
-      border-radius: 2px;
-    }
-    .frame {
-      height: 100%;
-      padding: 38px 44px 28px;
-      display: flex;
-      flex-direction: column;
-    }
-    h1 { font-size: 58px; margin-top: 10px; }
-    .family { font-size: 27px; margin-top: 2px; }
-    .divider { margin: 16px auto; }
-    .divider.big { margin: 14px auto 22px; }
-    .divider.big span { width: 120px; }
-    .cols {
-      flex: 1;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      align-items: start;
-    }
-    .cols > .col ~ .col { border-left: 1px solid var(--line); padding-left: 32px; }
-    .cols > .col:first-child { padding-right: 32px; }
-    .divider.mid { display: none; }
-    section h2 { font-size: 30px; }
-    .tag { margin: 4px 0 12px; font-size: 10px; }
-    ul { gap: 7px; }
-    li em { font-size: 15.5px; margin-top: 0; }
-    .duo { grid-template-columns: 1fr; gap: 12px; }
-    .duo > div + div { border-left: 0; padding-left: 0; }
-    .sub { font-size: 19px; margin-bottom: 6px; }
-    .served { font-size: 16.5px; margin-top: 12px; }
-    .kids { margin-top: 20px; padding: 12px 12px; }
-    .kids h3 { font-size: 20px; margin-bottom: 4px; }
-    .kids p { font-size: 13.5px; }
-    footer .divider { margin-top: 18px; }
-    footer p { font-size: 16.5px; }
-  }
-
-  @page { size: letter; margin: 0; }
-  @media print {
-    html, body { background: #fff; min-height: 0; }
-    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-    .page { padding: 0; }
-    .card {
-      width: 8.5in;
-      height: 11in;
-      margin: 0;
-      border-radius: 0;
-      box-shadow: none;
-      padding: 0.25in;
-      overflow: hidden;
-    }
-  }
-
-  .src { display: block; margin-top: 3px; font-size: 13.5px; font-weight: 400; line-height: 1.35; color: var(--green); }
-  ul { gap: 15px; }
-  .duo .sub:not(:first-child) { margin-top: 20px; }
-  .adr a { color: var(--green); text-underline-offset: 3px; text-decoration-color: var(--gold); }
-  .back { margin-top: 14px; }
-  .back a { color: var(--berry); }
-  .kids ul { gap: 10px; }
-  .shops { margin-top: 4px; }
-  .shops .adr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px 18px; }
-  @media (min-width: 880px), print {
-    .card { height: auto; }
-    .frame { height: auto; }
-    ul { gap: 11px; }
-    .src { font-size: 12.5px; }
-    .kids ul { gap: 8px; }
-    .shops .adr { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  }
-  @media print {
-    @page { margin: 0.35in; }
-    .card { width: auto; height: auto; padding: 0; overflow: visible; }
-    .frame { border: 0; outline: 0; padding: 0.1in 0.2in; }
-    li, .kids, .shops { break-inside: avoid; }
-    .back { display: none; }
-  }
+:root{--night:#16301F;--paper:#FBF7EE;--ink:#1E2A22;--muted:#5C6B61;--green:#1F4D3A;--berry:#8A2432;--gold:#A8844B;--line:#E2D7C3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.5 "Jost",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.w{max-width:860px;margin:0 auto;padding-inline:20px}
+header{background:var(--night);color:var(--paper);padding-block:36px 30px}
+header p{margin:0;color:#D9D2C2}
+h1{margin:4px 0 8px;font:700 clamp(40px,9vw,60px)/1 "Cormorant Garamond",Georgia,serif}
+nav{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:1px solid var(--line)}
+nav .w{display:flex;gap:8px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+nav .w::-webkit-scrollbar{display:none}
+nav a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 16px;border:1px solid var(--gold);border-radius:22px;color:var(--green);font-weight:500;font-size:16px;text-decoration:none}
+nav a:hover{background:var(--green);border-color:var(--green);color:#fff}
+a:focus-visible{outline:3px solid var(--berry);outline-offset:2px}
+section{padding-top:36px}
+h2{margin:0 0 4px;font:700 36px/1.1 "Cormorant Garamond",Georgia,serif;color:var(--berry)}
+article{padding:22px 0;border-bottom:1px solid var(--line)}
+article:last-child{border-bottom:0}
+h3{margin:0 0 10px;font:700 27px/1.15 "Cormorant Garamond",Georgia,serif;color:var(--green);text-wrap:balance}
+.part+.part{margin-top:14px}
+.ph{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 10px}
+h4{margin:0;font:600 17px/1.4 "Jost",sans-serif}
+.src{color:var(--berry);font-size:16px}
+.ing{margin:2px 0 0;font-size:18px}
+.todo{margin:2px 0 0;color:var(--muted);font-size:16px}
+.al{margin:4px 0 0;font-size:16px;color:var(--muted)}.al b{font-weight:600;color:var(--ink)}
+footer{margin-top:30px;border-top:1px solid var(--line);padding-block:24px 48px;color:var(--muted);font-size:16px}
+footer p{margin:0 0 10px;max-width:64ch}footer a{color:var(--berry)}
+@media(min-width:760px){.part{display:grid;grid-template-columns:230px minmax(0,1fr);column-gap:28px}.ph{display:block;grid-row:1/9}.src{display:block}.ing,.todo{margin-top:0}}
+@media print{nav{display:none}header{background:none;color:#000;padding:0}header p{color:#000}body{background:#fff;font-size:10pt}article{break-inside:avoid;padding:8px 0}.ing{font-size:10.5pt}}
 </style>
 </head>
 <body>
-<main class="page">
-  <article class="card">
-    <div class="frame">
-
-      <header>
-        <p class="when">25 décembre 2026 · Trois-Rivières · chez Sylvie</p>
-        <h1>Souper de Noël</h1>
-        <p class="family">D'où vient chaque plat</p>
-        <div class="divider big" aria-hidden="true">
-          <span></span>
-          <svg width="46" height="24" viewBox="0 0 44 22" fill="none" stroke="#1F4D3A" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M22 20V4"/><path d="M22 8c-3-3-7-3-9-2 2 3 6 4 9 2z"/><path d="M22 8c3-3 7-3 9-2-2 3-6 4-9 2z"/><path d="M22 14c-4-3-9-3-12-1 3 3 8 4 12 1z"/><path d="M22 14c4-3 9-3 12-1-3 3-8 4-12 1z"/><circle cx="22" cy="3" r="1.6" fill="#8A2432" stroke="none"/></svg>
-          <span></span>
-        </div>
-      </header>
-<div class="cols"><div class="col"><section><h2>L'apéro</h2><p class="tag">Bouchées passées</p><ul><li>Foie gras sur brioche <em>terrine de foie gras, gelée de pommes, brioche grillée et fleur de sel</em><span class="src">Foie gras et gelée : Au Pied de Cochon<br>Brioche : Le Toledo</span></li><li>Craquelins de riz au homard façon Tri Express <em>homard, sauce style kamis, oignons verts, tobiko et panko grillé</em><span class="src">Homard : La Mer<br>Préparés sur place par David</span></li><li>Bouchées chaudes aux olives<span class="src">Préparées par Valérie</span></li><li>Croûtons de poireaux et bacon <em>poireaux, cheddar extra-fort et bacon sur baguette</em><span class="src">Préparés par tante Dadou</span></li><li>Saucisses cocktail<span class="src">Préparées par Valérie</span></li></ul></section><div class="divider" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div><section><h2>Le buffet froid</h2><p class="tag">Terre et mer</p><p class="sub">La mer</p><ul><li>Gravlax, sauce aigrelette <em>blinis, câpres, oignon rouge, aneth et citron; sauce à la crème et au vinaigre balsamique blanc</em><span class="src">Gravlax et blinis : La Mer<br>Sauce : David</span></li><li>Terrine de saumon et pétoncles <em>estragon, épinards, citron et clémentine, avec un pain nordique</em><span class="src">Terrine : Le Toledo<br>Pain : Boulangerie Canaël</span></li><li>Truite fumée sur craquelins <em>fromage à la crème, citron et ciboulette</em><span class="src">Truite : Au Pied de Cochon<br>Tartinade : David</span></li><li>Montagne de grosses crevettes <em>crevettes tigrées cuites au court-bouillon, sauce chili et citron</em><span class="src">Crevettes : La Mer<br>Cuites sur place par David</span></li></ul><p class="sub" style="margin-top:22px">La terre</p><ul><li>Pâté croûte Richelieu <em>porc du Québec, foie gras et truffe, avec cornichons et moutarde de Dijon à l'érable</em><span class="src">Pâté : Le Toledo<br>Moutarde : Au Pied de Cochon</span></li><li>Magret de canard séché<span class="src">Le Toledo</span></li><li>Saucisson au gin et à l'épinette<span class="src">Au Pied de Cochon</span></li><li>Fromages d'ici et d'ailleurs <em>noix, raisins, miel et craquelins</em><span class="src">Choisis par Francis</span></li></ul></section></div><div class="divider mid" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div><div class="col"><section><h2>Le buffet chaud</h2><p class="tag">Traditionnel</p><ul><li>Rôti de dinde farci <em>farce au porc, aux champignons et aux noisettes; jus de volaille au porto</em><span class="src">Rôti : Fouquet Morel<br>Jus : fond de volaille maison de David</span></li><li>Filet de bœuf <em>cuit sous vide à 54 °C, puis saisi au beurre, à l'ail et au thym; sauce demi-glace de veau</em><span class="src">Filet : rapporté par Paul<br>Demi-glace : Canabec<br>Cuisson : David</span></li><li>Tourtière <em>servie avec un ketchup maison</em><span class="src">Au Pied de Cochon</span></li><li>Ragoût de pattes de porc et boulettes<span class="src">Fouquet Morel</span></li><li>Purée de pommes de terre <em>Yukon Gold et pommes de terre blanches, beurre et crème</em><span class="src">Pommes de terre : Paul<br>Purée : David</span></li><li>Carottes glacées <em>érable et moutarde de Dijon</em><span class="src">Carottes : Paul<br>Cuisson : David</span></li><li>Haricots verts <em>beurre et ail</em><span class="src">Haricots : Paul<br>Cuisson : David</span></li><li>Baguettes<span class="src">Fouquet Morel</span></li></ul></section><div class="divider" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div><section><h2>Les desserts</h2><p class="tag">Pour finir en douceur</p><ul><li>Bûches de Noël <em>Dubaï framboise et roulée pralinée</em><span class="src">Fouquet Morel</span></li><li>Tarte à l'érable<span class="src">Au Pied de Cochon</span></li><li>Tarte Bourdaloue aux poires <em>avec crème glacée à la vanille</em><span class="src">Tarte : Le Toledo<br>Crème glacée : Paul</span></li><li>Sucre à la crème à l'érable<span class="src">Au Pied de Cochon</span></li></ul><div class="kids"><h3>Pour les enfants</h3><ul><li>Macaroni au fromage<span class="src">Préparé par Valérie</span></li><li>Brochettes fromage et cerise<span class="src">Préparées par Valérie</span></li><li>Doigts de poulet<span class="src">Costco, rapportés par Paul</span></li><li>Une douceur juste pour eux<span class="src">Préparée par Valérie</span></li></ul></div></section></div></div><div class="divider" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div><div class="shops"><section><h2>Les adresses</h2><p class="tag">Où on a fait les courses</p><ul class="adr"><li><a href="https://www.aupieddecochon.ca/">Au Pied de Cochon</a><em>Montréal</em></li><li><a href="https://www.lamer.ca/">Poissonnerie La Mer</a><em>Montréal</em></li><li><a href="https://letoledo.com/">Le Toledo</a><em>Montréal</em></li><li><a href="https://fouquetmorel.com/">Fouquet Morel</a><em>Trois-Rivières</em></li><li>Boulangerie Canaël<em>Bromont</em></li><li><a href="https://canabec.net/">Canabec</a><em>fonds et demi-glaces</em></li></ul></section></div><footer><div class="divider" aria-hidden="true"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><path d="M6 0 7.2 4.8 12 6 7.2 7.2 6 12 4.8 7.2 0 6 4.8 4.8Z" fill="#A8844B"/></svg><span></span></div><p>Alexandre a ramassé les commandes à Montréal et Paul, celles de Trois-Rivières. Sylvie nous reçoit et s'occupe du vin.</p><p class="back"><a href="./">Voir le menu</a></p></footer></div></article></main></body></html>
+<header><div class="w"><p>Souper de Noël des Gélinas, 25 décembre 2026</p><h1>Les ingrédients</h1><p>Ce qu'il y a dans chaque plat, et d'où ça vient.</p></div></header>
+<nav aria-label="Sections du menu"><div class="w"><a href="#apero">L'apéro</a><a href="#mer">La mer</a><a href="#terre">La terre</a><a href="#chaud">Buffet chaud</a><a href="#desserts">Desserts</a><a href="#enfants">Pour les enfants</a></div></nav>
+<main class="w"><section id="apero"><h2>L'apéro</h2><article><h3>Foie gras sur brioche</h3><div class="part"><div class="ph"><h4>Terrine de foie gras</h4><span class="src">Au Pied de Cochon</span></div><p class="todo">La liste complète est sur l'étiquette. Demandez-la à David.</p></div><div class="part"><div class="ph"><h4>Brioche à foie gras</h4><span class="src">Le Toledo</span></div><p class="ing">Farine de blé, œufs, beurre, sucre, lait, eau, miel, levure, sel.</p></div><div class="part"><div class="ph"><h4>Gelée de pommes</h4><span class="src">Au Pied de Cochon</span></div><p class="todo">La liste complète est sur l'étiquette. Demandez-la à David.</p></div><div class="part"><div class="ph"><h4>Pour finir</h4><span class="src">David</span></div><p class="ing">Fleur de sel.</p></div></article><article><h3>Craquelins de riz au homard façon Tri Express</h3><div class="part"><div class="ph"><h4>Homard</h4><span class="src">La Mer</span></div><p class="ing">Chair de pinces et de jointures de homard de la Nouvelle-Écosse, cuite.</p></div><div class="part"><div class="ph"><h4>Garniture</h4><span class="src">David</span></div><p class="ing">Sauce style kamis, oignons verts, tobiko, panko grillé, craquelin de riz.</p></div></article><article><h3>Bouchées chaudes aux olives</h3><div class="part"><div class="ph"><h4>Fait maison</h4><span class="src">Valérie</span></div></div></article><article><h3>Croûtons de poireaux et bacon</h3><div class="part"><div class="ph"><h4>Fait maison</h4><span class="src">Tante Dadou</span></div><p class="ing">Poireaux, cheddar extra-fort, mayonnaise, bacon, baguette.</p></div></article><article><h3>Saucisses cocktail</h3><div class="part"><div class="ph"><h4>Plat mijoté</h4><span class="src">Valérie</span></div><p class="ing">Saucisses cocktail fumées Hygrade, sauce VH. Ketchup et moutarde à côté.</p></div></article></section><section id="mer"><h2>Buffet froid, la mer</h2><article><h3>Gravlax, sauce aigrelette</h3><div class="part"><div class="ph"><h4>Gravlax</h4><span class="src">La Mer</span></div><p class="ing">Saumon mariné au sel, légèrement parfumé à l'aneth.</p></div><div class="part"><div class="ph"><h4>Sauce aigrelette</h4><span class="src">David</span></div><p class="ing">Crème 35 %, vinaigre balsamique blanc, aneth, sel, poivre.</p></div><div class="part"><div class="ph"><h4>À côté</h4><span class="src">La Mer et David</span></div><p class="ing">Blinis de France, câpres, oignon rouge, aneth, citron.</p></div></article><article><h3>Terrine de saumon et pétoncles</h3><div class="part"><div class="ph"><h4>Terrine</h4><span class="src">Le Toledo</span></div><p class="ing">Saumon, pétoncles, œufs, crème, estragon, épinards, gel d'agrumes (citron, clémentine), fumet de poisson, beurre, ail, échalotes.</p></div><div class="part"><div class="ph"><h4>Pain nordique</h4><span class="src">Boulangerie Canaël</span></div></div></article><article><h3>Truite fumée sur craquelins</h3><div class="part"><div class="ph"><h4>Truite fumée</h4><span class="src">Au Pied de Cochon</span></div><p class="todo">La liste complète est sur l'étiquette. Demandez-la à David.</p></div><div class="part"><div class="ph"><h4>Tartinade</h4><span class="src">David</span></div><p class="ing">Truite fumée, fromage à la crème, citron, poivre. Ciboulette sur le dessus, craquelin à l'eau.</p></div></article><article><h3>Montagne de grosses crevettes</h3><div class="part"><div class="ph"><h4>Crevettes tigrées</h4><span class="src">La Mer</span></div><p class="ing">Crevettes tigrées noires du Vietnam, pelées et déveinées.</p></div><div class="part"><div class="ph"><h4>Court-bouillon</h4><span class="src">David</span></div><p class="ing">Eau, sel, citron, laurier, poivre. Sauce chili et citron à côté.</p></div></article></section><section id="terre"><h2>Buffet froid, la terre</h2><article><h3>Pâté croûte Richelieu</h3><div class="part"><div class="ph"><h4>Farce</h4><span class="src">Le Toledo</span></div><p class="ing">Épaule, échine et poitrine de porc du Québec, foie gras de canard, foie de volaille, truffe, pistaches, échalotes, gras de porc, poitrine de poulet, crème, jus de volaille, porto rouge, cognac, sel, sel nitrité, sucre, poivre, mélange 4 épices.</p></div><div class="part"><div class="ph"><h4>Pâte</h4><span class="src">Le Toledo</span></div><p class="ing">Farine de blé, beurre, lait, œufs, sel, sucre.</p></div><div class="part"><div class="ph"><h4>Gelée au porto</h4><span class="src">Le Toledo</span></div><p class="ing">Couenne de porc, porto rouge, oignons, carottes, ail, thym, romarin, persil, sel, poivre.</p></div><div class="part"><div class="ph"><h4>Moutarde de Dijon à l'érable</h4><span class="src">Au Pied de Cochon</span></div><p class="ing">Eau, graines de moutarde, vinaigre, beurre d'érable, sucre, sirop d'érable, farine de moutarde, sel, arôme naturel, colorant caramel, assaisonnement (sel), acide citrique, curcuma.</p><p class="al"><b>Contient&nbsp;:</b> sulfites, moutarde.</p></div></article><article><h3>Magret de canard séché</h3><div class="part"><div class="ph"><h4>Marinade</h4><span class="src">Le Toledo</span></div><p class="ing">Canard mulard, sel, sucre, orange, citron, lime, laurier, thym, poivre noir, poivre rose, poivre de Sichuan, baies de genièvre, graines de coriandre, anis étoilé.</p></div><div class="part"><div class="ph"><h4>Laquage</h4><span class="src">Le Toledo</span></div><p class="ing">Sirop d'érable, sauce soya, poivre noir, poivre rose, poivre de Sichuan, mélange 4 épices, piment d'Espelette.</p></div></article><article><h3>Saucisson au gin et à l'épinette</h3><div class="part"><div class="ph"><h4>Saucisson sec</h4><span class="src">Au Pied de Cochon</span></div><p class="todo">La liste complète est sur l'étiquette. Demandez-la à David.</p></div></article><article><h3>Fromages d'ici et d'ailleurs</h3><div class="part"><div class="ph"><h4>Fromages</h4><span class="src">Francis</span></div></div><div class="part"><div class="ph"><h4>À côté</h4><span class="src">Francis et David</span></div><p class="ing">Noix, raisins, miel, craquelins.</p></div></article></section><section id="chaud"><h2>Buffet chaud</h2><article><h3>Rôti de dinde farci</h3><div class="part"><div class="ph"><h4>Rôti</h4><span class="src">Fouquet Morel</span></div><p class="ing">Poitrine de dinde, porc, champignons forestiers, noisettes.</p></div><div class="part"><div class="ph"><h4>Jus de volaille</h4><span class="src">David</span></div><p class="ing">Fond de volaille maison, beurre, farine, porto.</p></div></article><article><h3>Filet de bœuf</h3><div class="part"><div class="ph"><h4>Filet</h4><span class="src">Paul et David</span></div><p class="ing">Filet de bœuf cuit sous vide à 54 °C, sel, poivre, thym, puis saisi au beurre et à l'ail.</p></div><div class="part"><div class="ph"><h4>Sauce</h4><span class="src">Canabec et David</span></div><p class="ing">Demi-glace de veau, beurre, base de bouillon.</p></div></article><article><h3>Tourtière</h3><div class="part"><div class="ph"><h4>Tourtière</h4><span class="src">Au Pied de Cochon</span></div><p class="ing">Porc, farine, beurre, oignons, pommes de terre, champignons, œufs, cidre de pomme, eau, ail dans l'huile (ail, eau, huile de canola, acide citrique, benzoate de sodium, sorbate de potassium, sulfites), sel, levure, épices.</p><p class="al"><b>Contient&nbsp;:</b> blé, lait, œufs, sulfites.</p></div><div class="part"><div class="ph"><h4>Ketchup maison</h4><span class="src">Au Pied de Cochon</span></div><p class="ing">Tomates, poivrons, choux, oignons, aubergines, pommes, courges, sel, sucre, vinaigre, graines de moutarde, épices.</p><p class="al"><b>Contient&nbsp;:</b> moutarde.</p></div></article><article><h3>Ragoût de pattes de porc et boulettes</h3><div class="part"><div class="ph"><h4>Ragoût à l'ancienne</h4><span class="src">Fouquet Morel</span></div><p class="ing">Porc, veau, chapelure, oignon, œuf, bouillon de poulet, farine grillée, épices (dont clou de girofle et cannelle), sel.</p><p class="al"><b>Contient&nbsp;:</b> blé, gluten, œuf, soya, sulfites.</p></div></article><article><h3>Purée de pommes de terre</h3><div class="part"><div class="ph"><h4>Fait maison</h4><span class="src">Paul et David</span></div><p class="ing">Pommes de terre Yukon Gold et blanches, beurre, crème 35 %, sel, poivre, muscade.</p></div></article><article><h3>Carottes glacées</h3><div class="part"><div class="ph"><h4>Fait maison</h4><span class="src">Paul et David</span></div><p class="ing">Carottes, beurre, sirop d'érable, moutarde de Dijon.</p></div></article><article><h3>Haricots verts</h3><div class="part"><div class="ph"><h4>Fait maison</h4><span class="src">Paul et David</span></div><p class="ing">Haricots verts, beurre, ail.</p></div></article><article><h3>Pain</h3><div class="part"><div class="ph"><h4>Baguette blanche</h4><span class="src">Fouquet Morel</span></div></div></article></section><section id="desserts"><h2>Desserts</h2><article><h3>Bûche Dubaï framboise</h3><div class="part"><div class="ph"><h4>Bûche moulée</h4><span class="src">Fouquet Morel</span></div><p class="ing">Biscuit moelleux au chocolat, croustillant à la pistache façon Dubaï, mousse au chocolat au lait à 44 %, coulis gélifié de framboise.</p><p class="al"><b>Contient&nbsp;:</b> lait, œufs, soya, sulfites, blé, gluten, noix, pistaches.</p></div></article><article><h3>Bûche roulée pralinée</h3><div class="part"><div class="ph"><h4>Bûche roulée</h4><span class="src">Fouquet Morel</span></div><p class="ing">Génoise à la vanille, crème au beurre pralinée, cœur de praliné.</p><p class="al"><b>Contient&nbsp;:</b> blé, gluten, soya, lait, œuf, noix.</p></div></article><article><h3>Tarte Bourdaloue aux poires</h3><div class="part"><div class="ph"><h4>Pâte sablée</h4><span class="src">Le Toledo</span></div><p class="ing">Farine de blé, sucre, beurre, œufs, poudre à pâte, sel.</p></div><div class="part"><div class="ph"><h4>Garniture</h4><span class="src">Le Toledo</span></div><p class="ing">Poires, amandes effilées, crème d'amande au rhum (beurre, sucre, poudre d'amande, œufs, fécule de maïs, rhum), nappage neutre.</p></div><div class="part"><div class="ph"><h4>À côté</h4><span class="src">Paul</span></div><p class="ing">Crème glacée à la vanille.</p></div></article><article><h3>Tarte à l'érable</h3><div class="part"><div class="ph"><h4>Tarte</h4><span class="src">Au Pied de Cochon</span></div><p class="todo">La liste complète est sur l'étiquette. Demandez-la à David.</p></div></article><article><h3>Sucre à la crème à l'érable</h3><div class="part"><div class="ph"><h4>Au sirop d'érable</h4><span class="src">Au Pied de Cochon</span></div><p class="todo">La liste complète est sur l'étiquette. Demandez-la à David.</p></div></article></section><section id="enfants"><h2>Pour les enfants</h2><article><h3>Macaroni au fromage</h3><div class="part"><div class="ph"><h4>Fait maison</h4><span class="src">Valérie</span></div></div></article><article><h3>Brochettes fromage et cerise</h3><div class="part"><div class="ph"><h4>Fait maison</h4><span class="src">Valérie</span></div><p class="ing">Fromage, cerises.</p></div></article><article><h3>Doigts de poulet</h3><div class="part"><div class="ph"><h4>Surgelés</h4><span class="src">Costco et Paul</span></div></div></article><article><h3>Une douceur juste pour eux</h3><div class="part"><div class="ph"><h4>Fait maison</h4><span class="src">Valérie</span></div></div></article></section></main>
+<footer><div class="w"><p><b>Allergies.</b> Les ingrédients des commerces viennent de leurs sites web, relevés le 25 décembre 2026. La mention « Contient » apparaît seulement quand le commerce la publie. Au Pied de Cochon indique que ses produits peuvent avoir été en contact avec des noix, des arachides et du gluten. En cas de doute, parlez à David avant de vous servir.</p><p><a href="./">Voir le menu de la soirée</a></p></div></footer>
+</body></html>
